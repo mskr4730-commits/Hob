@@ -2,129 +2,104 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#160d18">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#180b15">
 <title>محمد & شهد | حكايتنا</title>
 <style>
-:root{--bg:#160d18;--panel:#241526;--pink:#e99ab8;--gold:#e7c98a;--text:#fff4f7;--muted:#c9b7c3}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#392039 0,#160d18 48%);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
-button,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 18px;background:var(--pink);color:#271321;font-weight:bold}
-button.secondary{background:#443044;color:var(--text);border:1px solid #76536f}button.danger{background:#71364c;color:white}
-.wrap{width:min(960px,92%);margin:auto}.hero{text-align:center;padding:76px 12px 48px}.eyebrow{color:var(--gold);letter-spacing:2px}.hero h1{font-size:clamp(34px,8vw,62px);margin:10px 0;color:var(--pink)}.hero p{color:var(--muted);max-width:650px;margin:0 auto 24px}
-nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;padding:12px}.navbtn{background:#2b1a2d;color:var(--text);border:1px solid #563b55}
-section{padding:24px 0 42px}.card{background:linear-gradient(145deg,#2b1a2d,#201321);border:1px solid #54364f;border-radius:20px;padding:22px;margin:14px 0;box-shadow:0 12px 35px #0003}
-h2{color:var(--gold);margin-top:0}.center{text-align:center}.muted{color:var(--muted)}.counter{font-size:clamp(25px,6vw,42px);color:var(--pink);font-weight:bold;direction:ltr}
-.memories{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.memory{background:#1a111c;border:1px solid #51374d;border-radius:15px;padding:12px}.memory img{width:100%;height:180px;object-fit:cover;border-radius:10px}.memory h3{margin:8px 0 2px;color:var(--pink)}.memory p{margin:0;color:var(--muted);white-space:pre-wrap}
-footer{text-align:center;padding:28px;color:var(--muted)}
-#adminPanel{display:none;position:fixed;inset:0;background:#100a12f5;z-index:10;overflow:auto;padding:18px}
-.adminbox{width:min(760px,100%);margin:20px auto;background:#241526;border:1px solid #684663;border-radius:18px;padding:20px}
-label{display:block;color:var(--gold);margin:12px 0 5px}input,textarea{width:100%;background:#160d18;color:white;border:1px solid #65455e;border-radius:10px;padding:11px}textarea{min-height:90px;resize:vertical}.adminrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.hint{font-size:13px;color:#c9b7c3}
-#adminOpen{position:fixed;bottom:12px;left:12px;opacity:.22;background:#443044;color:white;padding:7px 10px;font-size:12px}#adminOpen:hover{opacity:1}
+:root{--bg:#100811;--panel:#21111f;--panel2:#2b1728;--pink:#ff6b9c;--rose:#ff9db9;--gold:#f5d58b;--text:#fff1f6;--muted:#c7aeba}
+*{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 50% -10%,#642340 0%,#261020 38%,var(--bg) 76%);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+button{font:inherit;cursor:pointer}.wrap{width:min(100% - 28px,760px);margin:auto;padding:22px 0 100px}
+.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;margin-bottom:22px}.pill{border:1px solid #75415f;border-radius:30px;padding:8px 12px;background:#2b1728aa}
+.hero{text-align:center;padding:34px 18px 28px;border:1px solid #75415f;background:linear-gradient(145deg,#35172fdd,#1a101ddd);border-radius:28px;box-shadow:0 18px 60px #0007;position:relative;overflow:hidden}
+.eyebrow{color:var(--gold);font-size:13px;letter-spacing:1px}.hero h1{font-size:clamp(30px,7vw,48px);margin:14px 0 8px}.hero h1 span{color:var(--rose)}.sub{color:var(--muted);line-height:1.9;font-size:14px;max-width:480px;margin:0 auto}
+.gift{font-size:76px;display:block;margin:18px auto 8px;filter:drop-shadow(0 8px 20px #ff4f8b55);animation:bob 2.5s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px) rotate(3deg)}}
+.primary{border:0;color:#351323;background:linear-gradient(120deg,#ffc1d4,#ff6b9c);font-weight:bold;border-radius:30px;padding:13px 25px;box-shadow:0 8px 24px #ff4f8b33;margin-top:16px}
+.section{display:none;margin-top:20px;animation:fade .35s ease}.section.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card{background:linear-gradient(145deg,#2d192b,#1b111d);border:1px solid #57334d;border-radius:22px;padding:20px;margin:13px 0;box-shadow:0 10px 30px #0003}
+h2{font-size:21px;margin:0 0 12px;color:#ffd4e1}.card p{color:#d9c3cf;line-height:1.95;margin:8px 0;font-size:14px}
+.counter{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:15px}.countbox{background:#160d18;border:1px solid #57334d;border-radius:15px;padding:14px 5px;text-align:center}.countbox b{display:block;font-size:25px;color:var(--rose)}.countbox small{color:var(--muted);font-size:11px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.tile{background:#160d18;border:1px solid #57334d;border-radius:17px;padding:16px;text-align:center;min-height:112px}.tile .ico{font-size:26px}.tile b{display:block;margin:8px 0;color:#ffe0e9;font-size:14px}.tile small{color:var(--muted);line-height:1.6}
+.promise{display:flex;gap:12px;align-items:flex-start;background:#160d18;border:1px solid #503047;border-radius:16px;padding:14px;margin:10px 0}.promise span{font-size:21px}.promise p{margin:0}
+.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.photo{border:1px dashed #88516f;background:#160d18;border-radius:16px;min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;position:relative;color:var(--muted);font-size:13px;padding:8px}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#170d18ed;backdrop-filter:blur(14px);border-top:1px solid #543047;display:flex;justify-content:center;gap:5px;padding:9px max(8px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom));z-index:5}
+.nav button{border:0;background:transparent;color:#c8aeba;border-radius:13px;padding:8px 10px;font-size:11px;min-width:58px}.nav button.active{background:#49233c;color:#ffd4e1}.nav i{display:block;font-style:normal;font-size:19px;margin-bottom:3px}
+.footer{text-align:center;color:#9e8293;font-size:11px;margin:24px 0}.heart{color:#ff719e}.hidden{display:none!important}
+#adminLauncher{position:fixed;left:8px;bottom:82px;z-index:7;background:#301b2d;color:#d9b6c8;border:1px solid #69445d;border-radius:20px;padding:6px 10px;font-size:10px;opacity:.35}
+#adminPanel{display:none;position:fixed;inset:0;z-index:20;background:#100811f5;overflow:auto;padding:16px}
+.adminbox{width:min(700px,100%);margin:12px auto;background:linear-gradient(145deg,#2d192b,#1b111d);border:1px solid #75415f;border-radius:20px;padding:18px}
+.adminbox label{display:block;color:var(--gold);margin:12px 0 5px;font-size:13px}.adminbox input,.adminbox textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #68445c;background:#160d18;color:#fff;font:inherit}.adminbox textarea{min-height:75px}
+.adminActions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.adminActions button{border:0;border-radius:20px;padding:10px 15px;background:linear-gradient(120deg,#ffc1d4,#ff6b9c);color:#351323;font-weight:bold}.adminActions .alt{background:#443044;color:#fff;border:1px solid #76536f}
+.adminNote{font-size:12px;color:#c7aeba;line-height:1.8}.adminMemory{border:1px solid #57334d;border-radius:12px;padding:10px;margin:8px 0}
+@media(max-width:420px){.nav button{min-width:0;padding:8px 7px}.nav{gap:1px}.grid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="hero">
-<div class="eyebrow">حكاية لها مكان خاص</div>
-<h1 id="siteTitle">محمد & شهد</h1>
-<p id="intro">بعض الحكايات لا تحتاج إلى كلام كثير، يكفي أنها تعني لنا الكثير.</p>
-<button onclick="document.querySelector('#story').scrollIntoView({behavior:'smooth'})">افتحي المفاجأة</button>
-</header>
-<nav>
-<button class="navbtn" onclick="go('home')">الرئيسية</button>
-<button class="navbtn" onclick="go('story')">حكايتنا</button>
-<button class="navbtn" onclick="go('promises')">وعود</button>
-<button class="navbtn" onclick="go('memories')">ذكرياتنا</button>
-<button class="navbtn" onclick="go('message')">رسالة</button>
+ <div class="top"><span class="pill">✦ حكاية صغيرة بتكبر كل يوم</span><span>محمد <span class="heart">♥</span> شهد</span></div>
+ <header class="hero" id="intro">
+  <div class="eyebrow" id="heroEyebrow">إلى ذكرى جميلة بدأت يومًا ما...</div>
+  <h1><span id="nameOne">محمد</span> <span>&</span> <span id="nameTwo">شهد</span></h1>
+  <p class="sub" id="introText">فيه أيام بتعدّي عادي، وفيه يوم بيبقى بداية لحكاية مختلفة. ودي مساحة صغيرة نفتكر فيها البداية واللحظات الحلوة.</p>
+  <span class="gift" id="giftIcon">🎁</span>
+  <button class="primary" id="openButton" onclick="openSite()">افتحي المفاجأة ✨</button>
+ </header>
+ <main id="main" class="hidden">
+  <section class="section active" id="home">
+   <div class="card" style="text-align:center">
+    <div class="eyebrow" id="dateEyebrow">من يوم 1 نوفمبر 2026</div>
+    <h2 style="font-size:25px;margin-top:10px" id="homeHeading">كل بداية حلوة تستاهل تتفتكر <span class="heart">♥</span></h2>
+    <p id="homeText">محمد وشهد — من أول يوم اتعرفنا فيه، بدأ فصل جديد مليان تفاصيل صغيرة تستاهل نحتفظ بيها.</p>
+    <div class="counter"><div class="countbox"><b id="days">29</b><small>يوم</small></div><div class="countbox"><b id="hours">00</b><small>ساعة</small></div><div class="countbox"><b id="minutes">00</b><small>دقيقة</small></div></div>
+    <p style="font-size:11px;margin-top:12px" id="dateCaption">الوقت من تاريخ أول معرفة: 1 / 11 / 2026</p>
+   </div>
+   <div class="grid"><div class="tile"><div class="ico">🌷</div><b>بداية الحكاية</b><small id="tileDate">1 نوفمبر 2026</small></div><div class="tile"><div class="ico">💌</div><b>تفاصيل صغيرة</b><small>هي اللي بتصنع الذكريات</small></div></div>
+  </section>
+  <section class="section" id="story"><div class="card"><h2 id="storyHeading">حكايتنا 🌙</h2><div id="storyContent"><p>مش لازم تكون الحكايات الكبيرة بدأت بحاجة كبيرة. ساعات بتبدأ بتعارف بسيط، وكلام عادي، وبعدها الأيام تضيف تفاصيل تخلي البداية دي مميزة.</p><p>ومن يوم 1 نوفمبر 2026، بقى عندنا تاريخ نرجع نفتكره ونبتسم.</p></div></div><div class="card"><h2>محطات من الحكاية</h2><div class="promise"><span>📅</span><p><b id="milestoneDate">1 نوفمبر 2026</b><br>أول يوم اتعرفنا فيه.</p></div><div class="promise"><span>✨</span><p><b>واللي جاي</b><br>لسه فيه ذكريات كتير تستاهل تتضاف هنا.</p></div></div></section>
+  <section class="section" id="promises"><div class="card"><h2>حاجات نتمنى نحافظ عليها 🤍</h2><div id="promiseList"><div class="promise"><span>🤝</span><p>الوضوح والصراحة، حتى في أصغر التفاصيل.</p></div><div class="promise"><span>🌿</span><p>الاحترام والتقدير في كل الظروف.</p></div><div class="promise"><span>☀️</span><p>إن الكلام الحلو يفضل موجود، مش بس في الأيام الحلوة.</p></div><div class="promise"><span>💗</span><p>نفرح لبعض، ونشجع بعض على أحلامنا.</p></div></div></div></section>
+  <section class="section" id="gallery"><div class="card"><h2>ركن الذكريات 📸</h2><p>الصور والذكريات اللي بتفضل معانا.</p><div class="photos" id="photoGrid"></div></div></section>
+  <section class="section" id="letter"><div class="card" style="text-align:center;padding:28px 22px"><div style="font-size:36px">💌</div><h2>رسالة صغيرة</h2><p id="letterGreeting" style="font-size:16px;color:#ffe2ec">يا شهد،</p><p id="letterText">حبيت أعمل المساحة دي عشان يفضل يوم 1 نوفمبر 2026 متسجل بشكل مختلف. أتمنى اللي جاي يكون مليان لحظات حلوة، وضحك، وراحة بال، وذكريات نفتكرها بكل خير.</p><p id="letterSign" style="color:var(--gold);font-size:17px">من محمد ✨</p></div></section>
+  <div class="footer">صُنعت بحب للتفاصيل الجميلة <span class="heart">♥</span> محمد & شهد</div>
+ </main>
+</div>
+<nav class="nav hidden" id="nav">
+ <button class="active" onclick="show('home',this)"><i>⌂</i>الرئيسية</button><button onclick="show('story',this)"><i>♡</i>حكايتنا</button><button onclick="show('promises',this)"><i>✧</i>وعود</button><button onclick="show('gallery',this)"><i>▧</i>الصور</button><button onclick="show('letter',this)"><i>✉</i>رسالة</button>
 </nav>
-<main>
-<section id="home"><div class="card center">
-<h2>من يوم بدأت الحكاية</h2><div class="counter" id="days">—</div><div class="muted">يوم من الذكريات</div>
-<p id="dateText" class="muted"></p>
-</div></section>
-<section id="story"><div class="card"><h2>حكايتنا</h2><p id="storyText">كل حكاية جميلة تبدأ بتفصيلة صغيرة، وبعدها تصبح التفاصيل كلها ذكرى غالية.</p></div></section>
-<section id="promises"><div class="card"><h2>وعود</h2><p id="promisesText">أن نكون صادقين، وأن نحترم بعضنا، وأن تظل الذكريات الجميلة حاضرة دائمًا.</p></div></section>
-<section id="memories"><h2 class="center">ركن الذكريات</h2><div class="memories" id="memoryList"></div></section>
-<section id="message"><div class="card center"><h2>رسالة</h2><p id="messageText">إلى صاحبة الحكاية… شكرًا لكل لحظة جميلة ولكل ذكرى تستحق أن تبقى.</p></div></section>
-</main>
-<footer>صُنعت هذه الصفحة بحب واهتمام ♥</footer>
-</div>
-<button id="adminOpen" onclick="adminLogin()">دخول الأدمن</button>
-
-<div id="adminPanel">
-<div class="adminbox">
-<h2>لوحة تحكم الأدمن</h2>
-<p class="hint">التعديلات تُحفظ في هذا المتصفح للمعاينة. لنشرها لكل الناس اضغط «تنزيل النسخة المحدّثة» ثم ارفع index.html إلى GitHub.</p>
-<label>عنوان الموقع</label><input id="fTitle">
-<label>المقدمة</label><textarea id="fIntro"></textarea>
-<label>تاريخ بداية الحكاية (YYYY-MM-DD)</label><input id="fDate" type="date">
-<label>نص الحكاية</label><textarea id="fStory"></textarea>
-<label>الوعود</label><textarea id="fPromises"></textarea>
-<label>الرسالة</label><textarea id="fMessage"></textarea>
-<hr style="border-color:#54364f;margin:20px 0">
-<h2>إضافة ذكرى</h2>
-<label>عنوان الذكرى</label><input id="mTitle">
-<label>وصف الذكرى</label><textarea id="mDesc"></textarea>
-<label>رابط صورة (اختياري)</label><input id="mImage" placeholder="https://...">
-<div class="adminrow"><button onclick="addMemory()">إضافة الذكرى</button></div>
-<div id="adminMemories"></div>
-<div class="adminrow">
-<button onclick="savePreview()">حفظ ومعاينة</button>
-<button onclick="downloadSite()">تنزيل النسخة المحدّثة</button>
-<button class="secondary" onclick="closeAdmin()">إغلاق</button>
-<button class="danger" onclick="resetData()">استعادة المحتوى الأصلي</button>
-</div>
-<p class="hint">كلمة المرور الافتراضية: 2468 — غيّرها في الكود قبل النشر، وتذكّر أنها ليست وسيلة حماية آمنة.</p>
+<button id="adminLauncher" onclick="adminLogin()">إدارة الموقع</button>
+<div id="adminPanel"><div class="adminbox">
+<h2>لوحة إدارة الموقع</h2>
+<p class="adminNote">التعديلات تُجهّز في ملف HTML جديد. بعد تنزيله، ارفعه إلى GitHub بدل index.html الحالي حتى تظهر التغييرات لكل الزوار. كلمة المرور داخل الصفحة ليست حماية أمنية حقيقية لأن ملفات GitHub Pages عامة.</p>
+<label>اسم صاحب الموقع</label><input id="aNameOne">
+<label>الاسم الثاني</label><input id="aNameTwo">
+<label>الجملة الصغيرة أعلى العنوان</label><input id="aEyebrow">
+<label>مقدمة الصفحة</label><textarea id="aIntro"></textarea>
+<label>رمز الهدية (إيموجي)</label><input id="aGift">
+<label>تاريخ بداية الحكاية</label><input id="aDate" type="date">
+<label>نص الصفحة الرئيسية</label><textarea id="aHome"></textarea>
+<label>نص الحكاية</label><textarea id="aStory"></textarea>
+<label>الوعود (كل وعد في سطر)</label><textarea id="aPromises"></textarea>
+<label>التحية في الرسالة</label><input id="aGreeting">
+<label>نص الرسالة</label><textarea id="aLetter"></textarea>
+<label>التوقيع</label><input id="aSign">
+<label>إضافة صور للذكريات (اختيار صور من جهازك)</label><input id="aPhotos" type="file" accept="image/*" multiple>
+<p class="adminNote">ملاحظة: الصور تُضمّن داخل ملف HTML وقد تجعل حجمه كبيرًا. اختر صورًا قليلة وصغيرة نسبيًا.</p>
+<div class="adminActions"><button onclick="downloadUpdated()">تنزيل الموقع بعد التعديل</button><button class="alt" onclick="closeAdmin()">إغلاق</button><button class="alt" onclick="resetAdmin()">استعادة النصوص الأصلية</button></div>
 </div></div>
-
 <script>
-/* غيّر كلمة المرور التالية قبل النشر. هذه حماية شكلية فقط لأن كلمة المرور موجودة داخل كود الصفحة. */
-const ADMIN_PASSWORD = "2468";
-const INITIAL_DATA = {
- title:"محمد & شهد", intro:"بعض الحكايات لا تحتاج إلى كلام كثير، يكفي أنها تعني لنا الكثير.",
- date:"2026-11-01",
- story:"كل حكاية جميلة تبدأ بتفصيلة صغيرة، وبعدها تصبح التفاصيل كلها ذكرى غالية.",
- promises:"أن نكون صادقين، وأن نحترم بعضنا، وأن تظل الذكريات الجميلة حاضرة دائمًا.",
- message:"إلى صاحبة الحكاية… شكرًا لكل لحظة جميلة ولكل ذكرى تستحق أن تبقى.",
- memories:[]
-};
-let data = structuredClone(INITIAL_DATA);
-try{const saved=localStorage.getItem("love_site_preview");if(saved)data={...data,...JSON.parse(saved)}}catch(e){}
-function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function render(){
- document.documentElement.style.setProperty('--pink','#e99ab8');
- document.getElementById('siteTitle').textContent=data.title;
- document.getElementById('intro').textContent=data.intro;
- document.getElementById('storyText').textContent=data.story;
- document.getElementById('promisesText').textContent=data.promises;
- document.getElementById('messageText').textContent=data.message;
- document.getElementById('dateText').textContent='بداية الحكاية: '+data.date;
- const start=new Date(data.date+'T00:00:00');const now=new Date();const days=Math.max(0,Math.floor((now-start)/86400000));
- document.getElementById('days').textContent=Number.isFinite(days)?days.toLocaleString('ar-EG'):'—';
- document.getElementById('memoryList').innerHTML=(data.memories||[]).map((m,i)=>`<article class="memory">${m.image?`<img src="${safe(m.image)}" alt="">`:''}<h3>${safe(m.title)}</h3><p>${safe(m.desc)}</p></article>`).join('')||'<p class="muted center">الذكريات التي ستضيفها ستظهر هنا.</p>';
-}
-function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
-function adminLogin(){const p=prompt('اكتب كلمة مرور الأدمن');if(p===ADMIN_PASSWORD){openAdmin()}else if(p!==null){alert('كلمة المرور غير صحيحة')}}
-function openAdmin(){
- fTitle.value=data.title;fIntro.value=data.intro;fDate.value=data.date;fStory.value=data.story;fPromises.value=data.promises;fMessage.value=data.message;
- document.getElementById('adminPanel').style.display='block';renderAdminMemories();
-}
+const ADMIN_PASSWORD="2468"; // غيّرها قبل النشر، لكنها ليست وسيلة حماية آمنة.
+const DEFAULTS={nameOne:"محمد",nameTwo:"شهد",eyebrow:"إلى ذكرى جميلة بدأت يومًا ما...",intro:"فيه أيام بتعدّي عادي، وفيه يوم بيبقى بداية لحكاية مختلفة. ودي مساحة صغيرة نفتكر فيها البداية واللحظات الحلوة.",gift:"🎁",date:"2026-11-01",home:"محمد وشهد — من أول يوم اتعرفنا فيه، بدأ فصل جديد مليان تفاصيل صغيرة تستاهل نحتفظ بيها.",story:"مش لازم تكون الحكايات الكبيرة بدأت بحاجة كبيرة. ساعات بتبدأ بتعارف بسيط، وكلام عادي، وبعدها الأيام تضيف تفاصيل تخلي البداية دي مميزة.\n\nومن يوم 1 نوفمبر 2026، بقى عندنا تاريخ نرجع نفتكره ونبتسم.",promises:["الوضوح والصراحة، حتى في أصغر التفاصيل.","الاحترام والتقدير في كل الظروف.","إن الكلام الحلو يفضل موجود، مش بس في الأيام الحلوة.","نفرح لبعض، ونشجع بعض على أحلامنا."],greeting:"يا شهد،",letter:"حبيت أعمل المساحة دي عشان يفضل يوم 1 نوفمبر 2026 متسجل بشكل مختلف. أتمنى اللي جاي يكون مليان لحظات حلوة، وضحك، وراحة بال، وذكريات نفتكرها بكل خير.",sign:"من محمد ✨",photos:[]};
+let siteData=JSON.parse(JSON.stringify(DEFAULTS));
+function openSite(){document.getElementById('intro').classList.add('hidden');document.getElementById('main').classList.remove('hidden');document.getElementById('nav').classList.remove('hidden');updateCounter()}
+function show(id,btn){document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+function updateCounter(){const start=new Date(siteData.date+'T00:00:00');const now=new Date();let diff=Math.max(0,now-start);document.getElementById('days').textContent=Math.floor(diff/86400000);document.getElementById('hours').textContent=String(Math.floor(diff/3600000)%24).padStart(2,'0');document.getElementById('minutes').textContent=String(Math.floor(diff/60000)%60).padStart(2,'0');const d=new Date(siteData.date+'T00:00:00');const fmt=new Intl.DateTimeFormat('ar-EG',{day:'numeric',month:'long',year:'numeric'}).format(d);document.getElementById('dateEyebrow').textContent='من يوم '+fmt;document.getElementById('dateCaption').textContent='الوقت من تاريخ بداية الحكاية: '+fmt;document.getElementById('tileDate').textContent=fmt;document.getElementById('milestoneDate').textContent=fmt}
+function renderData(){document.getElementById('nameOne').textContent=siteData.nameOne;document.getElementById('nameTwo').textContent=siteData.nameTwo;document.getElementById('heroEyebrow').textContent=siteData.eyebrow;document.getElementById('introText').textContent=siteData.intro;document.getElementById('giftIcon').textContent=siteData.gift;document.getElementById('homeText').textContent=siteData.home;document.getElementById('storyContent').innerHTML=siteData.story.split('\n').map(x=>'<p>'+escapeHTML(x)+'</p>').join('');document.getElementById('promiseList').innerHTML=siteData.promises.map((x,i)=>'<div class="promise"><span>'+['🤝','🌿','☀️','💗','✨','🌷'][i%6]+'</span><p>'+escapeHTML(x)+'</p></div>').join('');document.getElementById('letterGreeting').textContent=siteData.greeting;document.getElementById('letterText').textContent=siteData.letter;document.getElementById('letterSign').textContent=siteData.sign;document.getElementById('photoGrid').innerHTML=siteData.photos.map(src=>'<div class="photo"><img src="'+src+'" alt="ذكرى"></div>').join('')||'<div class="photo">الذكريات هتظهر هنا</div>';updateCounter()}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function adminLogin(){const p=prompt('كلمة مرور إدارة الموقع');if(p===ADMIN_PASSWORD)openAdmin();else if(p!==null)alert('كلمة المرور غير صحيحة')}
+function openAdmin(){aNameOne.value=siteData.nameOne;aNameTwo.value=siteData.nameTwo;aEyebrow.value=siteData.eyebrow;aIntro.value=siteData.intro;aGift.value=siteData.gift;aDate.value=siteData.date;aHome.value=siteData.home;aStory.value=siteData.story;aPromises.value=siteData.promises.join('\n');aGreeting.value=siteData.greeting;aLetter.value=siteData.letter;aSign.value=siteData.sign;document.getElementById('adminPanel').style.display='block'}
 function closeAdmin(){document.getElementById('adminPanel').style.display='none'}
-function readFields(){data.title=fTitle.value.trim();data.intro=fIntro.value;data.date=fDate.value||INITIAL_DATA.date;data.story=fStory.value;data.promises=fPromises.value;data.message=fMessage.value}
-function savePreview(){readFields();localStorage.setItem('love_site_preview',JSON.stringify(data));render();alert('اتحفظت المعاينة على هذا الجهاز. لتنشرها للزوار نزّل النسخة المحدّثة وارفعها على GitHub.')}
-function addMemory(){const title=document.getElementById('mTitle').value.trim();const desc=document.getElementById('mDesc').value.trim();const image=document.getElementById('mImage').value.trim();if(!title){alert('اكتب عنوان الذكرى أولًا');return}data.memories.push({title,desc,image});document.getElementById('mTitle').value='';document.getElementById('mDesc').value='';document.getElementById('mImage').value='';renderAdminMemories();savePreview()}
-function removeMemory(i){data.memories.splice(i,1);renderAdminMemories();savePreview()}
-function renderAdminMemories(){document.getElementById('adminMemories').innerHTML='<h3>الذكريات المضافة</h3>'+(data.memories||[]).map((m,i)=>`<div class="card"><b>${safe(m.title)}</b><p class="hint">${safe(m.desc)}</p><button class="danger" onclick="removeMemory(${i})">حذف</button></div>`).join('')}
-function resetData(){if(!confirm('هل تريد استعادة المحتوى الأصلي وحذف تعديلات المعاينة؟'))return;data=structuredClone(INITIAL_DATA);localStorage.removeItem('love_site_preview');openAdmin();render()}
-function downloadSite(){
- readFields();
- const source=document.documentElement.outerHTML;
- const updated=source.replace(/const INITIAL_DATA = \{[\s\S]*?\n\};/, 'const INITIAL_DATA = '+JSON.stringify(data,null,2)+';');
- const blob=new Blob(['<!doctype html>\n'+updated],{type:'text/html;charset=utf-8'});
- const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='index.html';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
- alert('تم تجهيز index.html. ارفع الملف إلى مستودع GitHub واستبدل الملف القديم به.');
-}
-render();
+async function downloadUpdated(){const d={nameOne:aNameOne.value,nameTwo:aNameTwo.value,eyebrow:aEyebrow.value,intro:aIntro.value,gift:aGift.value||'🎁',date:aDate.value||DEFAULTS.date,home:aHome.value,story:aStory.value,promises:aPromises.value.split('\n').map(x=>x.trim()).filter(Boolean),greeting:aGreeting.value,letter:aLetter.value,sign:aSign.value,photos:[...siteData.photos]};const files=[...document.getElementById('aPhotos').files];for(const f of files){if(f.size>900000){alert('في صورة حجمها كبير. اختار صور أصغر من 900 كيلوبايت للصورة الواحدة.');return}d.photos.push(await fileToDataURL(f))}const src=document.documentElement.outerHTML;const json=JSON.stringify(d);const updated=src.replace(/let siteData=JSON\.parse\(JSON\.stringify\(DEFAULTS\)\);/,'let siteData='+json+';');const blob=new Blob(['<!doctype html>\n'+updated],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='index.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);alert('اتجهز ملف index.html بالتعديلات. ارفعه على GitHub واستبدل الملف القديم.')}
+function fileToDataURL(file){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
+function resetAdmin(){if(!confirm('ترجع النصوص للقيم الأصلية؟'))return;siteData=JSON.parse(JSON.stringify(DEFAULTS));openAdmin()}
+setInterval(updateCounter,60000);renderData();
 </script>
 </body>
 </html>
